@@ -8,10 +8,10 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   if (document.readyState === 'complete') {
-    setTimeout(hideSkeleton, 420);
+    setTimeout(hideSkeleton, 380);
   } else {
-    window.addEventListener('load', () => setTimeout(hideSkeleton, 420));
-    setTimeout(hideSkeleton, 1600);
+    window.addEventListener('load', () => setTimeout(hideSkeleton, 380));
+    setTimeout(hideSkeleton, 1500);
   }
 
   // Set current year in footer
@@ -19,6 +19,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
+
+  // Reliable smooth scroll to top (fixes sticky header #top issue)
+  const backToTop = document.getElementById('backToTop');
+  const brandLink = document.querySelector('.brand');
+  [backToTop, brandLink].forEach((el) => {
+    if (!el) return;
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
 
   // Mobile drawer toggle
   const menuBtn = document.getElementById('mobileMenuBtn');
@@ -38,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Partnership form handling
+  // Partnership form handling (Telegram only)
   const form = document.getElementById('partnerForm');
   const feedback = document.getElementById('formFeedback');
 
@@ -47,17 +58,17 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
 
       const name = document.getElementById('partnerName').value.trim();
-      const contact = document.getElementById('partnerContact').value.trim();
+      const telegram = document.getElementById('partnerTelegram').value.trim();
       const format = document.getElementById('partnerFormat').value;
 
-      if (!name || !contact) {
-        feedback.textContent = 'Пожалуйста, укажите имя и контакт для связи.';
+      if (!name || !telegram) {
+        feedback.textContent = 'Пожалуйста, укажите имя и ваш Telegram.';
         feedback.classList.add('error');
         return;
       }
 
       feedback.classList.remove('error');
-      feedback.textContent = `Заявка принята (${format}). Мы свяжемся с вами по контакту: ${contact}`;
+      feedback.textContent = `Заявка принята (${format}). Напишем вам в Telegram: ${telegram}`;
       form.reset();
     });
   }
