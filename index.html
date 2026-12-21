@@ -7,10 +7,41 @@
   <meta name="description" content="PANTHEON GROUP — сформированная медиабаинговая команда с собственной инфраструктурой, тех. отделом, фармом Google-аккаунтов и экспертизой в Crypto & FX." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Golos+Text:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="is-loading">
+  <!-- Skeleton Loading Screen -->
+  <div class="skeleton-screen" id="skeletonScreen" aria-hidden="true">
+    <div class="container skeleton-wrap">
+      <div class="skeleton-header">
+        <div class="sk-box sk-brand"></div>
+        <div class="sk-nav">
+          <div class="sk-box sk-link"></div>
+          <div class="sk-box sk-link"></div>
+          <div class="sk-box sk-link"></div>
+        </div>
+        <div class="sk-box sk-btn-sm"></div>
+      </div>
+      <div class="skeleton-hero">
+        <div class="sk-col-left">
+          <div class="sk-box sk-tag"></div>
+          <div class="sk-box sk-h1"></div>
+          <div class="sk-box sk-h1 short"></div>
+          <div class="sk-box sk-p"></div>
+          <div class="sk-box sk-p short"></div>
+          <div class="sk-actions">
+            <div class="sk-box sk-btn"></div>
+            <div class="sk-box sk-btn"></div>
+          </div>
+        </div>
+        <div class="sk-col-right">
+          <div class="sk-box sk-card"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -20,6 +51,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Навигация">
+        <a href="#why-us">Преимущества</a>
         <a href="#sources">Источники</a>
         <a href="#assets">Инфраструктура</a>
         <a href="#partnership">Партнёрство</a>
@@ -27,7 +59,7 @@
 
       <div class="header-cta">
         <a href="#contact" class="btn-wave btn-primary btn-sm">
-          <span>Обсудить партнёрство 🤝</span>
+          <span>Обсудить партнёрство</span>
         </a>
       </div>
 
@@ -38,195 +70,238 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#why-us" class="mobile-link">Преимущества</a>
       <a href="#sources" class="mobile-link">Источники трафика</a>
-      <a href="#assets" class="mobile-link">Что у нас есть</a>
+      <a href="#assets" class="mobile-link">Инфраструктура</a>
       <a href="#partnership" class="mobile-link">Партнёрство</a>
       <a href="#contact" class="btn-wave btn-primary btn-full mobile-link">
-        <span>Обсудить партнёрство 🤝</span>
+        <span>Обсудить партнёрство</span>
       </a>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Asymmetric Hero Section -->
     <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-badge">
-          <span class="dot"></span>
-          <span>Media Buying &amp; Investment Partnership 🤝</span>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>Media Buying &amp; Strategic Investment</span>
+          </div>
+
+          <h1 class="hero-title">
+            Вход в готовую арбитражную <em>инфраструктуру</em>, а не запуск с нуля
+          </h1>
+
+          <p class="hero-subtitle">
+            Мы — <strong>PANTHEON GROUP</strong>. Сформированная медиабаинговая команда с собственным фармом, тех. отделом, HR и выстроенной системой управления. Ищем стратегического партнёра для масштабирования на условиях <strong>Profit Share</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn-wave btn-primary">
+              <span>Назначить встречу</span>
+            </a>
+            <a href="#why-us" class="btn-wave btn-secondary">
+              <span>Почему это выгодно</span>
+            </a>
+          </div>
         </div>
 
-        <h1 class="hero-title">
-          Стратегические партнёрства и инвестиции в действующую арбитражную команду
-        </h1>
+        <aside class="hero-panel" aria-label="Ключевые показатели команды">
+          <div class="panel-top">
+            <span class="panel-label">INVESTMENT BRIEF</span>
+            <span class="panel-status">Открыты к диалогу</span>
+          </div>
 
-        <p class="hero-subtitle">
-          Мы — <strong>PANTHEON GROUP</strong>, сформированная медиабаинговая команда с собственной инфраструктурой, техническими решениями и выстроенной системой управления.
-        </p>
+          <div class="panel-rows">
+            <div class="panel-row">
+              <span class="panel-key">Профильная вертикаль</span>
+              <strong class="panel-val">Crypto &amp; FX</strong>
+              <span class="panel-sub">Готовы к запуску новых вертикалей и масштабных проектов</span>
+            </div>
 
-        <div class="hero-actions">
-          <a href="#contact" class="btn-wave btn-primary">
-            <span>Назначить встречу 📅</span>
-          </a>
-          <a href="#assets" class="btn-wave btn-secondary">
-            <span>Что у нас уже есть ↓</span>
-          </a>
+            <div class="panel-row">
+              <span class="panel-key">Ключевой актив</span>
+              <strong class="panel-val">Свой фарм и Google-шоп</strong>
+              <span class="panel-sub">Высокий траст, своя клиентская база и низкая себестоимость</span>
+            </div>
+
+            <div class="panel-row">
+              <span class="panel-key">Формат сделки</span>
+              <strong class="panel-val">Profit Share</strong>
+              <span class="panel-sub">Индивидуальные условия, открытые цифры и презентация результатов</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Lead-Warming Strip (Strongest Pitch Points Right After Hero) -->
+    <section class="section section-warm" id="why-us">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-tag">01 / ПОЧЕМУ PANTHEON GROUP</span>
+            <h2 class="section-title">Вы инвестируете в действующий механизм с подтверждённой экспертизой</h2>
+          </div>
+          <p class="section-lead">
+            Рынок арбитража требует месяцев на сбор команды, тесты и поиск расходников. У нас этот этап уже пройден — ресурс партнёра сразу направляется на объёмы и масштабирование.
+          </p>
         </div>
 
-        <div class="hero-metrics">
-          <div class="metric-item">
-            <span class="metric-label">Вертикали</span>
-            <span class="metric-value">Crypto &amp; FX 📈</span>
-            <span class="metric-note">Готовы к масштабированию новых направлений</span>
-          </div>
-          <div class="metric-item">
-            <span class="metric-label">Ресурсная база</span>
-            <span class="metric-value">In-House ⚙️</span>
-            <span class="metric-note">Свой фарм, шоп аккаунтов, тех. отдел и HR</span>
-          </div>
-          <div class="metric-item">
-            <span class="metric-label">Формат сделки</span>
-            <span class="metric-value">Profit Share 💼</span>
-            <span class="metric-note">Партнёрство на базе готовой инфраструктуры</span>
-          </div>
+        <div class="proof-grid">
+          <article class="proof-card">
+            <div class="proof-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Независимость от подрядчиков</h3>
+            <p>Собственный фарм и действующий шоп Google-аккаунтов закрывают вопрос расходников с высокой надёжностью и низкой себестоимостью.</p>
+          </article>
+
+          <article class="proof-card">
+            <div class="proof-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            <h3>Опыт в сложных вертикалях</h3>
+            <p>Сильный штат Media Buyers с практикой в Crypto &amp; FX, базой успешных тестов и проверенных рекламных связок.</p>
+          </article>
+
+          <article class="proof-card">
+            <div class="proof-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <h3>Управляемый масштаб</h3>
+            <p>Свой тех. отдел, HR для быстрого найма и выстроенная операционная структура контроля показателей.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Traffic Sources Section (with attached 3D images) -->
+    <!-- Traffic Sources Section -->
     <section class="section" id="sources">
       <div class="container">
-        <div class="section-head">
-          <span class="section-tag">01 / ИСТОЧНИКИ ТРАФИКА</span>
-          <h2 class="section-title">Полноценная инфраструктура для запуска и масштабирования 🚀</h2>
-          <p class="section-desc">
-            Работаем с ключевыми рекламными платформами без зависимости от сторонних подрядчиков — от расходников до аналитики.
+        <div class="section-header-split">
+          <div>
+            <span class="section-tag">02 / ИСТОЧНИКИ ТРАФИКА</span>
+            <h2 class="section-title">Инфраструктура для запуска и масштабирования</h2>
+          </div>
+          <p class="section-lead">
+            Работаем с ключевыми рекламными платформами: от технической подготовки и прогрева до стабильного пролива.
           </p>
         </div>
 
         <div class="sources-grid">
           <article class="source-card">
             <div class="source-media">
-              <img src="assets/images/google-ads.jpg" alt="Google Ads 3D" loading="lazy" />
+              <img src="assets/images/google-ads.jpg" alt="Google Ads" loading="lazy" />
             </div>
             <div class="source-body">
-              <div class="source-top">
+              <div class="source-meta">
                 <h3>Google Ads</h3>
-                <span class="source-pill">Свой фарм и шоп 🛡️</span>
+                <span class="source-badge">Свой фарм и шоп</span>
               </div>
-              <p>
-                Собственное производство трастовых Google-аккаунтов с низкой себестоимостью, клиентской базой и стабильными запусками.
-              </p>
+              <p>Собственное производство трастовых аккаунтов с клиентской базой, высокой живучестью и минимальной себестоимостью.</p>
             </div>
           </article>
 
           <article class="source-card">
             <div class="source-media">
-              <img src="assets/images/facebook-ads.jpg" alt="Facebook Ads 3D" loading="lazy" />
+              <img src="assets/images/facebook-ads.jpg" alt="Facebook" loading="lazy" />
             </div>
             <div class="source-body">
-              <div class="source-top">
+              <div class="source-meta">
                 <h3>Facebook</h3>
-                <span class="source-pill">Масштабирование ⚡</span>
+                <span class="source-badge">Масштабирование</span>
               </div>
-              <p>
-                Отлаженная инфраструктура, проверенные связки и техническое сопровождение для уверенного пролива и объёмов.
-              </p>
+              <p>Отлаженная инфраструктура, проверенные связки и техническое сопровождение для уверенного набора объёмов.</p>
             </div>
           </article>
 
           <article class="source-card">
             <div class="source-media">
-              <img src="assets/images/tiktok-ads.jpg" alt="TikTok Ads 3D" loading="lazy" />
+              <img src="assets/images/tiktok-ads.jpg" alt="TikTok и другие источники" loading="lazy" />
             </div>
             <div class="source-body">
-              <div class="source-top">
-                <h3>TikTok и другие источники</h3>
-                <span class="source-pill">Новые связки 🎯</span>
+              <div class="source-meta">
+                <h3>TikTok и др.</h3>
+                <span class="source-badge">Новые связки</span>
               </div>
-              <p>
-                Системное тестирование новых форматов, креативов и источников трафика под различные гео и вертикали.
-              </p>
+              <p>Системное тестирование новых форматов, подходов и источников трафика под целевые гео и вертикали.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Assets / What We Have Section -->
-    <section class="section section-alt" id="assets">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-tag">02 / ФУНДАМЕНТ КОМАНДЫ</span>
-          <h2 class="section-title">Что у нас уже есть 📊</h2>
-          <p class="section-desc">
-            Мы предлагаем не создание команды с нуля, а вход в работающую систему с ресурсами и экспертизой.
+    <!-- Full Infrastructure / Assets Section (Asymmetric Split) -->
+    <section class="section section-warm" id="assets">
+      <div class="container assets-layout">
+        <div class="assets-sticky">
+          <span class="section-tag">03 / ФУНДАМЕНТ КОМАНДЫ</span>
+          <h2 class="section-title">Что у нас уже выстроено</h2>
+          <p class="section-lead">
+            Семь ключевых опор, которые позволяют нам запускать и масштабировать проекты без операционных провалов.
           </p>
+          <a href="#contact" class="btn-wave btn-primary">
+            <span>Запросить презентацию</span>
+          </a>
         </div>
 
-        <div class="assets-grid">
-          <div class="asset-card">
-            <div class="asset-head">
-              <span class="asset-emoji">🚀</span>
-              <span class="asset-num">01</span>
+        <div class="assets-list">
+          <div class="asset-item">
+            <span class="asset-num">01</span>
+            <div class="asset-text">
+              <h3>Инфраструктура трафика</h3>
+              <p>Полноценная база для запуска и масштабирования Google Ads, Facebook, TikTok и других источников трафика.</p>
             </div>
-            <h3>Инфраструктура трафика</h3>
-            <p>Полноценная инфраструктура для запуска и масштабирования Google Ads, Facebook, TikTok и других источников трафика.</p>
           </div>
 
-          <div class="asset-card">
-            <div class="asset-head">
-              <span class="asset-emoji">📈</span>
-              <span class="asset-num">02</span>
+          <div class="asset-item">
+            <span class="asset-num">02</span>
+            <div class="asset-text">
+              <h3>Штат Media Buyers</h3>
+              <p>Сильная команда медиабайеров с практической экспертизой в Crypto &amp; FX. Готовы к запуску других вертикалей и крупных проектов.</p>
             </div>
-            <h3>Штат Media Buyers</h3>
-            <p>Сильный штат медиабайеров с практической экспертизой в Crypto &amp; FX. Готовы к запуску других вертикалей и масштабных проектов.</p>
           </div>
 
-          <div class="asset-card">
-            <div class="asset-head">
-              <span class="asset-emoji">🛡️</span>
-              <span class="asset-num">03</span>
+          <div class="asset-item">
+            <span class="asset-num">03</span>
+            <div class="asset-text">
+              <h3>Собственный фарм и шоп Google-аккаунтов</h3>
+              <p>Действующий шоп с высоким уровнем траста, собственной клиентской базой и низкой себестоимостью производства.</p>
             </div>
-            <h3>Собственный фарм и Google-шоп</h3>
-            <p>Действующий шоп Google-аккаунтов с высоким уровнем траста, собственной клиентской базой и низкой себестоимостью производства.</p>
           </div>
 
-          <div class="asset-card">
-            <div class="asset-head">
-              <span class="asset-emoji">⚙️</span>
-              <span class="asset-num">04</span>
+          <div class="asset-item">
+            <span class="asset-num">04</span>
+            <div class="asset-text">
+              <h3>Собственный технический отдел</h3>
+              <p>Разработка, интеграции, автоматизация рутинных процессов и бесперебойное сопровождение рекламных запусков.</p>
             </div>
-            <h3>Собственный технический отдел</h3>
-            <p>Обеспечивает разработку, интеграции, автоматизацию процессов и бесперебойное техническое сопровождение запусков.</p>
           </div>
 
-          <div class="asset-card">
-            <div class="asset-head">
-              <span class="asset-emoji">📚</span>
-              <span class="asset-num">05</span>
+          <div class="asset-item">
+            <span class="asset-num">05</span>
+            <div class="asset-text">
+              <h3>База наработок и связок</h3>
+              <p>Большая база успешных тестов, рабочих рекламных связок и накопленной экспертизы для быстрого старта.</p>
             </div>
-            <h3>База наработок и связок</h3>
-            <p>Большая база накопленной экспертизы, успешных тестов и проверенных рекламных связок для быстрого старта.</p>
           </div>
 
-          <div class="asset-card">
-            <div class="asset-head">
-              <span class="asset-emoji">👥</span>
-              <span class="asset-num">06</span>
+          <div class="asset-item">
+            <span class="asset-num">06</span>
+            <div class="asset-text">
+              <h3>Собственный HR-отдел</h3>
+              <p>Оперативный поиск специалистов, формирование новых юнитов и быстрое масштабирование команды под бюджет.</p>
             </div>
-            <h3>Собственный HR-отдел</h3>
-            <p>Позволяет оперативно подбирать специалистов, формировать новые юниты и масштабировать команды под задачи.</p>
           </div>
 
-          <div class="asset-card asset-card-wide">
-            <div class="asset-head">
-              <span class="asset-emoji">📊</span>
-              <span class="asset-num">07</span>
-            </div>
-            <div class="asset-wide-body">
-              <h3>Выстроенная операционная структура</h3>
-              <p>Прозрачная система управления, финансового учёта и контроля ключевых показателей эффективности (KPI) на каждом этапе.</p>
+          <div class="asset-item">
+            <span class="asset-num">07</span>
+            <div class="asset-text">
+              <h3>Операционная структура и контроль KPI</h3>
+              <p>Выстроенная система управления, прозрачной отчётности и контроля ключевых финансовых показателей.</p>
             </div>
           </div>
         </div>
@@ -235,71 +310,61 @@
 
     <!-- Partnership & Contact Section -->
     <section class="section" id="partnership">
-      <div class="container">
-        <div class="partnership-wrap">
-          <div class="partnership-info">
-            <span class="section-tag">03 / ЧТО МЫ ИЩЕМ</span>
-            <h2 class="section-title">Долгосрочное партнёрство на условиях Profit Share 💼</h2>
-            <p class="partnership-lead">
-              Ищем стратегического инвестора или сильного бизнес-партнёра для масштабирования действующих направлений и совместного запуска новых проектов.
-            </p>
+      <div class="container partnership-layout">
+        <div class="partnership-dark-card">
+          <span class="panel-label">04 / ПРЕДЛОЖЕНИЕ ДЛЯ ПАРТНЁРА</span>
+          <h2 class="dark-card-title">Стратегическое партнёрство на условиях Profit Share</h2>
+          <p class="dark-card-lead">
+            Ищем стратегического инвестора или сильного бизнес-партнёра для долгосрочного сотрудничества, масштабирования действующих направлений и совместного запуска новых проектов.
+          </p>
 
-            <ul class="partnership-list">
-              <li>
-                <span class="li-emoji">✅</span>
-                <div>
-                  <strong>Готовая база вместо старта с нуля</strong>
-                  <span>Действующие специалисты, свои аккаунты, тех. отдел и наработанная экспертиза уже в работе.</span>
-                </div>
-              </li>
-              <li>
-                <span class="li-emoji">🤝</span>
-                <div>
-                  <strong>Индивидуальный формат сотрудничества</strong>
-                  <span>Обсуждаем условия Profit Share, бюджеты и цели под конкретный масштаб проекта.</span>
-                </div>
-              </li>
-              <li>
-                <span class="li-emoji">📊</span>
-                <div>
-                  <strong>Открытая презентация результатов</strong>
-                  <span>Готовы провести встречу, показать кейсы, цифры и операционные процессы команды.</span>
-                </div>
-              </li>
-            </ul>
-          </div>
+          <ul class="dark-card-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Готовая инфраструктура, специалисты и ресурсы без ожидания сборки с нуля</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Очная или онлайн-встреча с демонстрацией результатов и цифр</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Индивидуальный формат сотрудничества под цели и объём партнёра</span>
+            </li>
+          </ul>
+        </div>
 
-          <div class="contact-card" id="contact">
-            <h3>Назначить встречу и обсудить условия 💬</h3>
-            <p class="contact-sub">Оставьте контакты — свяжемся, презентуем возможности и согласуем удобное время созвона.</p>
+        <div class="contact-card" id="contact">
+          <span class="section-tag">СВЯЗАТЬСЯ С НАМИ</span>
+          <h3>Назначить встречу и обсудить формат</h3>
+          <p class="contact-sub">Оставьте контактные данные — мы проведём презентацию возможностей команды и обсудим условия.</p>
 
-            <form id="partnerForm" class="partner-form" novalidate>
-              <div class="form-group">
-                <label for="partnerName">Имя или компания</label>
-                <input type="text" id="partnerName" name="name" placeholder="Например: Алексей / Alpha Capital" required />
-              </div>
+          <form id="partnerForm" class="partner-form" novalidate>
+            <div class="form-group">
+              <label for="partnerName">Имя или компания</label>
+              <input type="text" id="partnerName" name="name" placeholder="Например: Алексей / Capital Group" required />
+            </div>
 
-              <div class="form-group">
-                <label for="partnerContact">Telegram или контакт для связи</label>
-                <input type="text" id="partnerContact" name="contact" placeholder="@username или телефон" required />
-              </div>
+            <div class="form-group">
+              <label for="partnerContact">Telegram или телефон для связи</label>
+              <input type="text" id="partnerContact" name="contact" placeholder="@username или +7..." required />
+            </div>
 
-              <div class="form-group">
-                <label for="partnerFormat">Интересующий формат</label>
-                <select id="partnerFormat" name="format">
-                  <option value="Стратегическое партнёрство (Profit Share)">Стратегическое партнёрство (Profit Share)</option>
-                  <option value="Инвестиции в масштабирование">Инвестиции в масштабирование</option>
-                  <option value="Совместный запуск новой вертикали">Совместный запуск новой вертикали</option>
-                </select>
-              </div>
+            <div class="form-group">
+              <label for="partnerFormat">Интересующий формат</label>
+              <select id="partnerFormat" name="format">
+                <option value="Стратегическое партнёрство (Profit Share)">Стратегическое партнёрство (Profit Share)</option>
+                <option value="Инвестиции в масштабирование">Инвестиции в масштабирование</option>
+                <option value="Совместный запуск новой вертикали">Совместный запуск новой вертикали</option>
+              </select>
+            </div>
 
-              <button type="submit" class="btn-wave btn-primary btn-full">
-                <span>Отправить заявку 🤝</span>
-              </button>
+            <button type="submit" class="btn-wave btn-primary btn-full">
+              <span>Отправить заявку на встречу</span>
+            </button>
 
-              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
-            </form>
-          </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
@@ -313,7 +378,7 @@
       </div>
       <div class="footer-right">
         <span>© <span id="year"></span> PANTHEON GROUP</span>
-        <a href="#top" class="back-top">Наверх ↑</a>
+        <a href="#top" class="back-top">Наверх</a>
       </div>
     </div>
   </footer>

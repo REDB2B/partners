@@ -1,4 +1,19 @@
 document.addEventListener('DOMContentLoaded', () => {
+  // Skeleton screen smooth dismiss
+  const skeleton = document.getElementById('skeletonScreen');
+  const hideSkeleton = () => {
+    if (!skeleton) return;
+    skeleton.classList.add('is-hidden');
+    document.body.classList.remove('is-loading');
+  };
+
+  if (document.readyState === 'complete') {
+    setTimeout(hideSkeleton, 420);
+  } else {
+    window.addEventListener('load', () => setTimeout(hideSkeleton, 420));
+    setTimeout(hideSkeleton, 1600);
+  }
+
   // Set current year in footer
   const yearEl = document.getElementById('year');
   if (yearEl) {
@@ -42,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       feedback.classList.remove('error');
-      feedback.textContent = `Заявка принята 🤝 (${format}). Мы свяжемся с вами по контакту: ${contact}`;
+      feedback.textContent = `Заявка принята (${format}). Мы свяжемся с вами по контакту: ${contact}`;
       form.reset();
     });
   }
