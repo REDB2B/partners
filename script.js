@@ -57,12 +57,11 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
 
-      const name = document.getElementById('partnerName').value.trim();
       const telegram = document.getElementById('partnerTelegram').value.trim();
       const format = document.getElementById('partnerFormat').value;
 
-      if (!name || !telegram) {
-        feedback.textContent = 'Пожалуйста, укажите имя и ваш Telegram.';
+      if (!telegram) {
+        feedback.textContent = 'Пожалуйста, укажите ваш Telegram.';
         feedback.classList.add('error');
         return;
       }
